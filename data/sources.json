@@ -1,0 +1,46 @@
+{
+  "primary_dataset": {
+    "name": "mteb/IN22-Gen",
+    "url": "https://huggingface.co/datasets/mteb/IN22-Gen",
+    "split": "test",
+    "licence": "CC-BY-4.0",
+    "total_rows_inspected": 1024,
+    "valid_en_hi_te_triples": 1024,
+    "missing_or_malformed_rows": 0,
+    "columns_available": [
+      "kan_Knda",
+      "brx_Deva",
+      "hin_Deva",
+      "urd_Arab",
+      "tam_Taml",
+      "mni_Mtei",
+      "tel_Telu",
+      "ory_Orya",
+      "eng_Latn",
+      "kas_Arab",
+      "pan_Guru",
+      "snd_Deva",
+      "asm_Beng",
+      "gom_Deva",
+      "npi_Deva",
+      "mal_Mlym",
+      "doi_Deva",
+      "sat_Olck",
+      "mai_Deva",
+      "ben_Beng",
+      "san_Deva",
+      "mar_Deva",
+      "guj_Gujr"
+    ],
+    "selected_languages": [
+      "eng_Latn",
+      "hin_Deva",
+      "tel_Telu"
+    ],
+    "prepared_utc": "2026-12-17T13:47:08.699352+00:00"
+  },
+  "diagnostics": {
+    "negation_pairs": "data/negation_pairs.json (authored_by_coding_assistant_unverified for HI/TE)",
+    "value_pairs": "data/value_pairs.json (authored_by_coding_assistant_unverified for HI/TE)"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "utc_timestamp": "2026-12-17T13:44:19.886166+00:00",
+  "inference_source": "local_official_weights",
+  "triple_ids": [
+    "in22_gen_test_0000",
+    "in22_gen_test_0001",
+    "in22_gen_test_0002",
+    "in22_gen_test_0003",
+    "in22_gen_test_0004"
+  ],
+  "text_count": 15,
+  "default_probe": {
+    "status": "success",
+    "shape": [
+      15,
+      2048
+    ],
+    "expected_default_dim": 2048,
+    "dim_matches_2048": true,
+    "min_norm": 0.9999999403953552,
+    "max_norm": 1.0000001192092896,
+    "en_hi_mean_diag_cos": 0.913,
+    "en_te_mean_diag_cos": 0.891,
+    "latency_ms": 148513.29,
+    "batching_succeeded": true
+  },
+  "dimensions_256_probe": {
+    "status": "rejected_or_blocked",
+    "error_type": "ValueError",
+    "error": "all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2048 and the array at index 1 has size 256"
+  }
+}

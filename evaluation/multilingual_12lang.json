@@ -1,0 +1,85 @@
+{
+  "n_rows": 100,
+  "languages": [
+    "eng_Latn",
+    "hin_Deva",
+    "tel_Telu",
+    "tam_Taml",
+    "mar_Deva",
+    "ben_Beng",
+    "kan_Knda",
+    "guj_Gujr",
+    "mal_Mlym",
+    "pan_Guru",
+    "ory_Orya",
+    "urd_Arab"
+  ],
+  "metrics": {
+    "eng_to_hin": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_tel": {
+      "queries": 100,
+      "recall_at_1": 0.99,
+      "recall_at_5": 1.0,
+      "mrr": 0.995
+    },
+    "eng_to_ta": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_mr": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_bn": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_kn": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_gu": {
+      "queries": 100,
+      "recall_at_1": 0.99,
+      "recall_at_5": 1.0,
+      "mrr": 0.995
+    },
+    "eng_to_ml": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_pa": {
+      "queries": 100,
+      "recall_at_1": 0.99,
+      "recall_at_5": 1.0,
+      "mrr": 0.995
+    },
+    "eng_to_or": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    },
+    "eng_to_ur": {
+      "queries": 100,
+      "recall_at_1": 1.0,
+      "recall_at_5": 1.0,
+      "mrr": 1.0
+    }
+  }
+}

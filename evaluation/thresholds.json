@@ -1,0 +1,13 @@
+{
+  "calibration_status": "calibrated_on_dev_partition",
+  "dev_pairs_used": 400,
+  "dev_best_f1": 0.9937,
+  "dev_pos_mean_sim": 0.918,
+  "dev_neg_max_mean_sim": 0.6171,
+  "thresholds": {
+    "match_threshold": 0.79,
+    "low_similarity_threshold": 0.64,
+    "ambiguity_margin": 0.04
+  },
+  "generated_utc": "2026-12-17T13:49:03.648390+00:00"
+}

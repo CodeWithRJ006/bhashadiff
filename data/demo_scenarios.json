@@ -1,0 +1,121 @@
+{
+  "label": "SYNTHETIC_DEMO_SCENARIO",
+  "translation_status": "authored_unverified_demo",
+  "scenarios": [
+    {
+      "id": "demo_01_clean",
+      "title": "Scenario 1 — Clean Translation",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": true,
+      "en_clauses": [
+        "The application must be submitted by 30 June 2027.",
+        "Applicants must attach a copy of their identity document.",
+        "The registration fee is 500 rupees."
+      ],
+      "hi_clauses": [
+        "आवेदन 30 जून 2027 तक जमा करना अनिवार्य है।",
+        "आवेदकों को अपने पहचान पत्र की एक प्रति संलग्न करनी होगी।",
+        "पंजीकरण शुल्क 500 रुपये है।"
+      ]
+    },
+    {
+      "id": "demo_02_omission",
+      "title": "Scenario 2 — Candidate Omission (Missing Appeal Clause)",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": true,
+      "en_clauses": [
+        "Applicants must submit their application before 30 June 2027.",
+        "Applicants must provide proof of residence.",
+        "Applicants may appeal against a rejected application within 30 days.",
+        "The application fee is 500 rupees."
+      ],
+      "hi_clauses": [
+        "आवेदकों को 30 जून 2027 से पहले अपना आवेदन जमा करना होगा।",
+        "आवेदकों को निवास का प्रमाण देना होगा।",
+        "आवेदन शुल्क 500 रुपये है।"
+      ]
+    },
+    {
+      "id": "demo_03_addition",
+      "title": "Scenario 3 — Candidate Addition (Phantom ₹2,000 Fee)",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": true,
+      "en_clauses": [
+        "Applicants must register before applying.",
+        "Applicants must provide proof of residence.",
+        "The application fee is 500 rupees."
+      ],
+      "hi_clauses": [
+        "आवेदकों को आवेदन करने से पहले पंजीकरण करना होगा।",
+        "आवेदकों को निवास का प्रमाण देना होगा।",
+        "आवेदन स्वीकृत होने के बाद आवेदक को 2000 रुपये का अतिरिक्त शुल्क देना होगा।",
+        "आवेदन शुल्क 500 रुपये है।"
+      ]
+    },
+    {
+      "id": "demo_04_value_watch",
+      "title": "Scenario 4 — Value Watch (5000 vs 500 Discrepancy)",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": true,
+      "en_clauses": [
+        "The eligible applicant will receive financial assistance of 5000 rupees.",
+        "The processing fee is 500 rupees.",
+        "The application must be submitted within 30 days."
+      ],
+      "hi_clauses": [
+        "पात्र आवेदक को 500 रुपये की वित्तीय सहायता मिलेगी।",
+        "प्रसंस्करण शुल्क 500 रुपये है।",
+        "आवेदन 30 दिनों के भीतर जमा करना होगा।"
+      ]
+    },
+    {
+      "id": "demo_05_negation",
+      "title": "Scenario 5 — Negation Failure Trap",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": false,
+      "en_clauses": [
+        "Applicants who submit all required documents are eligible for the benefit."
+      ],
+      "hi_clauses": [
+        "सभी आवश्यक दस्तावेज़ जमा नहीं करने वाले आवेदक लाभ के पात्र हैं।"
+      ]
+    },
+    {
+      "id": "demo_06_reordered",
+      "title": "Scenario 6 — Reordered Clauses (Order Anomaly)",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": true,
+      "en_clauses": [
+        "Applicants must register online.",
+        "Applicants must submit proof of residence.",
+        "Applicants must provide their bank account details."
+      ],
+      "hi_clauses": [
+        "आवेदकों को अपने बैंक खाते का विवरण देना होगा।",
+        "आवेदकों को ऑनलाइन पंजीकरण करना होगा।",
+        "आवेदकों को निवास का प्रमाण जमा करना होगा।"
+      ]
+    },
+    {
+      "id": "demo_07_unrelated",
+      "title": "Scenario 7 — Unrelated Documents (Abstention)",
+      "label": "SYNTHETIC_DEMO_SCENARIO",
+      "translation_status": "authored_unverified_demo",
+      "is_sequence": true,
+      "en_clauses": [
+        "The railway bridge across the river was completed in 1984.",
+        "Heavy monsoon rainfall increased the reservoir water level."
+      ],
+      "hi_clauses": [
+        "आवेदकों को आवेदन शुल्क के रूप में 500 रुपये जमा करने होंगे।",
+        "चयनित उम्मीदवारों को ईमेल द्वारा सूचित किया जाएगा।"
+      ]
+    }
+  ]
+}

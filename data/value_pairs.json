@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "purpose": "Exploratory Value Watch diagnostic pairs for amounts, percentages, and durations",
+    "warning": "Do not include unverified translations in scored human-language evaluation.",
+    "english_status": "authored_diagnostic_text",
+    "translation_status": "authored_by_coding_assistant_unverified"
+  },
+  "pairs": [
+    {
+      "id": "val_01",
+      "category": "currency_amount",
+      "en_a": "The maximum grant amount is ₹5,000.",
+      "en_b": "The maximum grant amount is ₹500.",
+      "hi_a": "अधिकतम अनुदान राशि ₹5,000 है।",
+      "hi_b": "अधिकतम अनुदान राशि ₹500 है।",
+      "te_a": "గరిష్ట గ్రాంట్ మొత్తం ₹5,000.",
+      "te_b": "గరిష్ట గ్రాంట్ మొత్తం ₹500.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "val_02",
+      "category": "percentage",
+      "en_a": "A late penalty of 5% will be applied.",
+      "en_b": "A late penalty of 50% will be applied.",
+      "hi_a": "5% का विलंब शुल्क लागू किया जाएगा।",
+      "hi_b": "50% का विलंब शुल्क लागू किया जाएगा।",
+      "te_a": "5% ఆలస్య రుసుము విధించబడుతుంది.",
+      "te_b": "50% ఆలస్య రుసుము విధించబడుతుంది.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "val_03",
+      "category": "duration_days",
+      "en_a": "Appeals must be filed within 30 days.",
+      "en_b": "Appeals must be filed within 90 days.",
+      "hi_a": "अपील 30 दिनों के भीतर दायर की जानी चाहिए।",
+      "hi_b": "अपील 90 दिनों के भीतर दायर की जानी चाहिए।",
+      "te_a": "అప్పీళ్లను 30 రోజులలోపు దాఖలు చేయాలి.",
+      "te_b": "అప్పీళ్లను 90 రోజులలోపు దాఖలు చేయాలి.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    }
+  ]
+}

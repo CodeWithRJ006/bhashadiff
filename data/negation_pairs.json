@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "purpose": "Exploratory negation and polarity diagnostic pairs for Phase 2/evaluation",
+    "warning": "These diagnostics are not evidence of legal equivalence. Do not include unverified translations in scored human-language evaluation.",
+    "english_status": "authored_diagnostic_text",
+    "translation_status": "authored_by_coding_assistant_unverified"
+  },
+  "pairs": [
+    {
+      "id": "neg_01",
+      "category": "eligibility",
+      "en_a": "The applicant is eligible for the subsidy.",
+      "en_b": "The applicant is not eligible for the subsidy.",
+      "hi_a": "आवेदक सब्सिडी के लिए पात्र है।",
+      "hi_b": "आवेदक सब्सिडी के लिए पात्र नहीं है।",
+      "te_a": "దరఖాస్తుదారు సబ్సిడీకి అర్హుడు.",
+      "te_b": "దరఖాస్తుదారు సబ్సిడీకి అర్హుడు కాదు.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_02",
+      "category": "permission",
+      "en_a": "Commercial use of this facility is permitted.",
+      "en_b": "Commercial use of this facility is prohibited.",
+      "hi_a": "इस सुविधा का व्यावसायिक उपयोग अनुमत है।",
+      "hi_b": "इस सुविधा का व्यावसायिक उपयोग निषिद्ध है।",
+      "te_a": "ఈ సౌకర్యాన్ని వాణిజ్యపరంగా ఉపయోగించడానికి అనుమతి ఉంది.",
+      "te_b": "ఈ సౌకర్యాన్ని వాణిజ్యపరంగా ఉపయోగించడం నిషేధించబడింది.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_03",
+      "category": "obligation",
+      "en_a": "Submitting an identity document is required.",
+      "en_b": "Submitting an identity document is optional.",
+      "hi_a": "पहचान दस्तावेज़ जमा करना अनिवार्य है।",
+      "hi_b": "पहचान दस्तावेज़ जमा करना वैकल्पिक है।",
+      "te_a": "గుర్తింపు పత్రాన్ని సమర్పించడం తప్పనిసరి.",
+      "te_b": "గుర్తింపు పత్రాన్ని సమర్పించడం ఐచ్ఛికం.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_04",
+      "category": "refund",
+      "en_a": "The application fee is refundable.",
+      "en_b": "The application fee is non-refundable.",
+      "hi_a": "आवेदन शुल्क वापस करने योग्य है।",
+      "hi_b": "आवेदन शुल्क वापस करने योग्य नहीं है।",
+      "te_a": "దరఖాస్తు రుసుము తిరిగి చెల్లించబడుతుంది.",
+      "te_b": "దరఖాస్తు రుసుము తిరిగి చెల్లించబడదు.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_05",
+      "category": "timing",
+      "en_a": "Payment must be completed before the deadline.",
+      "en_b": "Payment must be completed after the deadline.",
+      "hi_a": "भुगतान अंतिम तिथि से पहले पूरा किया जाना चाहिए।",
+      "hi_b": "भुगतान अंतिम तिथि के बाद पूरा किया जाना चाहिए।",
+      "te_a": "చెల్లింపు గడువుకు ముందు పూర్తి చేయాలి.",
+      "te_b": "చెల్లింపు గడువు తర్వాత పూర్తి చేయాలి.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_06",
+      "category": "inclusion",
+      "en_a": "Taxes are included in the total fee.",
+      "en_b": "Taxes are excluded from the total fee.",
+      "hi_a": "कुल शुल्क में कर शामिल हैं।",
+      "hi_b": "कुल शुल्क से कर बाहर रखे गए हैं।",
+      "te_a": "మొత్తం రుసుములో పన్నులు చేర్చబడ్డాయి.",
+      "te_b": "మొత్తం రుసుము నుండి పన్నులు మినహాయించబడ్డాయి.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_07",
+      "category": "approval",
+      "en_a": "The request has been approved.",
+      "en_b": "The request has been rejected.",
+      "hi_a": "अनुरोध स्वीकृत कर लिया गया है।",
+      "hi_b": "अनुरोध अस्वीकृत कर दिया गया है।",
+      "te_a": "అభ్యర్థన ఆమోదించబడింది.",
+      "te_b": "అభ్యర్థన తిరస్కరించబడింది.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_08",
+      "category": "validity",
+      "en_a": "The certificate remains valid for renewal.",
+      "en_b": "The certificate is no longer valid for renewal.",
+      "hi_a": "प्रमाणपत्र नवीनीकरण के लिए वैध है।",
+      "hi_b": "प्रमाणपत्र अब नवीनीकरण के लिए वैध नहीं है।",
+      "te_a": "ధృవపత్రం పునరుద్ధరణకు చెల్లుబాటులో ఉంది.",
+      "te_b": "ధృవపత్రం ఇకపై పునరుద్ధరణకు చెల్లుబాటు కాదు.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_09",
+      "category": "liability",
+      "en_a": "The agency is liable for delays.",
+      "en_b": "The agency is not liable for delays.",
+      "hi_a": "देरी के लिए एजेंसी उत्तरदायी है।",
+      "hi_b": "देरी के लिए एजेंसी उत्तरदायी नहीं है।",
+      "te_a": "ఆలస్యాలకు ఏజెన్సీ బాధ్యత వహిస్తుంది.",
+      "te_b": "ఆలస్యాలకు ఏజెన్సీ బాధ్యత వహించదు.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_10",
+      "category": "transferability",
+      "en_a": "The permit is transferable to another person.",
+      "en_b": "The permit is non-transferable to another person.",
+      "hi_a": "परमिट किसी अन्य व्यक्ति को हस्तांतरणीय है।",
+      "hi_b": "परमिट किसी अन्य व्यक्ति को अहस्तांतरणीय है।",
+      "te_a": "పర్మిట్ మరొక వ్యక్తికి బదిలీ చేయదగినది.",
+      "te_b": "పర్మిట్ మరొక వ్యక్తికి బదిలీ చేయలేనిది.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_11",
+      "category": "exemption",
+      "en_a": "Small businesses are exempt from this charge.",
+      "en_b": "Small businesses are not exempt from this charge.",
+      "hi_a": "छोटे व्यवसाय इस शुल्क से मुक्त हैं।",
+      "hi_b": "छोटे व्यवसाय इस शुल्क से मुक्त नहीं हैं।",
+      "te_a": "చిన్న వ్యాపారాలకు ఈ ఛార్జీ నుండి మినహాయింపు ఉంది.",
+      "te_b": "చిన్న వ్యాపారాలకు ఈ ఛార్జీ నుండి మినహాయింపు లేదు.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    },
+    {
+      "id": "neg_12",
+      "category": "disclosure",
+      "en_a": "Beneficiary names must be disclosed publicly.",
+      "en_b": "Beneficiary names must not be disclosed publicly.",
+      "hi_a": "लाभार्थी के नाम सार्वजनिक रूप से प्रकट किए जाने चाहिए।",
+      "hi_b": "लाभार्थी के नाम सार्वजनिक रूप से प्रकट नहीं किए जाने चाहिए।",
+      "te_a": "లబ్ధిదారుల పేర్లను బహిరంగంగా వెల్లడించాలి.",
+      "te_b": "లబ్ధిదారుల పేర్లను బహిరంగంగా వెల్లడించకూడదు.",
+      "translation_status": "authored_by_coding_assistant_unverified"
+    }
+  ]
+}
