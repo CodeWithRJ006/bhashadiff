@@ -62,7 +62,7 @@ All Param 2 calls across the repository (`src/probe.py`, `src/harvest.py`, `src/
 | `verify_demo_en/hi` (`src/harvest_demos.py`) | 14 | 38 | `cache` | 0.00 ms |
 | `src/core/embedder.py` (Event API) | 0 | 0 | `live` (18:00 IST cutoff respected) | 0.00 ms |
 | `src/app.py` opt-in GPU toggle (default OFF) | 0 | 0 | `local_official_weights` (lazy-imported) | 0.00 ms |
-| **Total (`model_calls.jsonl`)** | **154** | **4,334** | **138 local batches + 16 cache hits** | **52,049.59 ms** |
+| **Total (`model_calls.jsonl`)** | **154 log records** | **4,334** | **138 embedding batches + 16 cache hits** | **52,049.59 ms** |
 
 - **Unique Cached Vectors**: `4,096 × 2048` float32 L2-normalised (`cache/vectors.npy`: `31.73 MB`; `cache/index.json`: `1.26 MB`).
 
@@ -85,14 +85,15 @@ All Param 2 calls across the repository (`src/probe.py`, `src/harvest.py`, `src/
 | `tel_to_eng` | 824 | 824 | **1.0000** | **1.0000** | **1.0000** |
 
 ### Report B — Synthetic Sequence Corruption (`SYNTHETIC_SEQUENCE_FIXTURE_FROM_PARALLEL_SENTENCES`)
-Calibrated on the 200-sample DEV split only (`match_threshold=0.79`, `low_similarity_threshold=0.64`, `dev_best_f1=0.9937`):
+Calibrated on the 200-sample DEV split only (`match_threshold=0.79`, `low_similarity_threshold=0.64`, `dev_best_f1=0.9937`). *Note: synthetic corruptions are easy fixtures (deleted or substituted sentences from unrelated topics are trivially unmatched) and are not proof of real-world translator-error detection:*
 - **CLEAN False-Alarm Rate**: `0.0100` (`2 / 200` clauses)
 - **DELETION**: Precision `0.9756`, Recall `1.0000`, **F1 `0.9877`**
 - **INSERTION**: Precision `1.0000`, Recall `1.0000`, **F1 `1.0000`**
 - **REORDERING**: Precision `1.0000`, Recall `0.5000`, **F1 `0.6667`** *(monotonic inversion flags the out-of-order clause conservatively rather than both swapped clauses, yielding 1.0000 precision and 0.5000 recall)*
 - **SYNTHETIC_SEMANTIC_SUBSTITUTION**: Precision `0.9756`, Recall `1.0000`, **F1 `0.9877`**
 
-### Report C — Deterministic Lexical Baselines (N = 1,024)
+### Report C — Deterministic Lexical Baselines (N = 1,024 Full Corpus)
+*Note: Report C lexical baselines were computed on the full `1,024`-triple pool, whereas Report A Param 2 was evaluated on the `824`-triple held-out test split (same-pool comparison not re-run for lexical baselines). Moreover, public parallel-sentence benchmarks like IN22-Gen are near-saturated and should not be treated as proof of real-world document accuracy.*
 | Script Regime | Direction | Method | Recall@1 | Recall@5 | MRR |
 | --- | --- | --- | ---: | ---: | ---: |
 | Cross-script | `eng_to_hin` | Token Overlap | 0.1953 | 0.2588 | 0.2252 |
@@ -121,8 +122,8 @@ Calibrated on the 200-sample DEV split only (`match_threshold=0.79`, `low_simila
 - **Mean English Negation Pair Cosine**: **`0.9056`** (e.g., `eligible` vs `not eligible`: `0.8640`; `before` vs `after`: `0.9498`) — demonstrating why high cosine similarity does not prove legal equivalence.
 - **Value Watch**: Detected **3 / 3** diagnostic value pairs (`₹5,000` vs `₹500`, `5%` vs `50%`, `30 days` vs `90 days`) and **30 / 1,024** real EN–HI literal differences in `mteb/IN22-Gen` after Unicode digit, ordinal, and EN/HI/TE month normalisation.
 
-### 12-Language Cross-Lingual Coverage & Auto-Detection (`N = 100` IN22-Gen Sample)
-BhashaDiff includes deterministic Unicode-script + lexical-cue language auto-detection (`detect_language` in [splitter.py](src/core/splitter.py)) and pre-cached Param 2 embeddings for **12 languages** (`eng_Latn` plus 11 Indian languages: `hin_Deva`, `tel_Telu`, `tam_Taml`, `mar_Deva`, `ben_Beng`, `kan_Knda`, `guj_Gujr`, `mal_Mlym`, `pan_Guru`, `ory_Orya`, `urd_Arab`). On the 100-sample benchmark (`evaluation/multilingual_12lang.json`), Param 2 achieves **0.99–1.00 Recall@1** and **1.00 Recall@5** across all 11 Indian languages.
+### 12-Language Cross-Lingual Coverage & Script Detection (`N = 100` IN22-Gen Pool)
+BhashaDiff uses deterministic **Unicode script-block detection** (`detect_language` in [splitter.py](src/core/splitter.py)) with simple lexical cues to distinguish Devanagari Hindi vs Marathi — **Unicode detects script, not language**, so shared-script variants remain heuristic. Pre-cached Param 2 embeddings cover **12 languages** (`eng_Latn` plus 11 Indian languages: `hin_Deva`, `tel_Telu`, `tam_Taml`, `mar_Deva`, `ben_Beng`, `kan_Knda`, `guj_Gujr`, `mal_Mlym`, `pan_Guru`, `ory_Orya`, `urd_Arab`). On this **100-row candidate pool** (`evaluation/multilingual_12lang.json`, an easier pool than the 824-row test split), Param 2 achieves **0.99–1.00 Recall@1** and **1.00 Recall@5** across all 11 Indian languages.
 
 ### Demo Scenario Verification (`SYNTHETIC_DEMO_SCENARIO`, `authored_unverified_demo`)
 Full clause-by-clause results are in [evaluation/demo_scenarios_report.md](evaluation/demo_scenarios_report.md):
