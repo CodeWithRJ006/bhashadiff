@@ -13,6 +13,7 @@ Hard rules:
 
 from __future__ import annotations
 
+import importlib.util
 import json
 import sys
 from pathlib import Path
@@ -541,14 +542,30 @@ def render_model_audit_tab(index: dict[str, Any]) -> None:
 
 
 def main() -> None:
+    has_local_gpu_deps = (
+        importlib.util.find_spec("torch") is not None
+        and importlib.util.find_spec("transformers") is not None
+    )
     with st.sidebar:
         st.markdown("### Inference Settings")
-        st.checkbox(
-            "Enable Local Param 2 GPU Inference (requires local weights)",
-            value=False,
-            key="enable_local_gpu",
-            help="Opt-in: embeds custom/uploaded clauses on your local CUDA GPU via bharatgenai/Param2-Embedding-1.4B and persists to cache/.",
-        )
+        if has_local_gpu_deps:
+            st.checkbox(
+                "Enable Local Param 2 GPU Inference (requires local weights)",
+                value=False,
+                key="enable_local_gpu",
+                help="Opt-in: embeds custom/uploaded clauses on your local CUDA GPU via bharatgenai/Param2-Embedding-1.4B and persists to cache/.",
+            )
+        else:
+            st.checkbox(
+                "Enable Local Param 2 GPU Inference (requires local weights)",
+                value=False,
+                disabled=True,
+                key="enable_local_gpu",
+            )
+            st.info(
+                "Local GPU inference requires local weights & requirements-local.txt; "
+                "cloud demo runs offline from the 4,096-vector Param 2 cache."
+            )
 
     render_header()
     index = load_json(str(CACHE_DIR / "index.json"))
